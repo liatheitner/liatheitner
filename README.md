@@ -1,8 +1,8 @@
 # Hi, I'm Liat 👋
 
-**Design systems architect building for a world where people and AI agents use the same product.**
+**I design and build AI products where agents propose and people confirm.**
 
-I design systems that both designers and coding agents can read. Lately that means components for agentic UI, design knowledge that agents can follow, and small AI tools I build myself to test ideas from start to finish.
+I work where AI meets the people using a product: how an agent suggests work, how people review and approve it, and the design system that keeps it consistent from design to code. I also build small AI tools myself to test product ideas from start to finish.
 
 ### What I've worked on
 
@@ -17,7 +17,7 @@ I design systems that both designers and coding agents can read. Lately that mea
 
 ### How I like to work
 
-Agents propose, people confirm. Show one new idea at a time. Write down the decisions, not just the screens.
+Put AI where people already work, not in a separate AI space. Show one new idea at a time. Write down the decisions, not just the screens.
 
 ### Find me
 
