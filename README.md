@@ -1,12 +1,13 @@
 # Hi, I'm Liat 👋
 
-**I design and build AI products where agents propose and people confirm.**
+**Agentic experience strategy, AI product design and design systems, from idea to code.**
 
-I work where AI meets the people using a product: how an agent suggests work, how people review and approve it, and the design system that keeps it consistent from design to code. I also build small AI tools myself to test product ideas from start to finish.
+I work where AI meets the people using a product: what agents should do, how several agents work together across a product suite, how people review and approve what an agent proposes, and the design system that keeps it all consistent from design to code. I also build small AI tools myself to test product ideas from start to finish.
 
 ### What I've worked on
 
 - **An agentic design system on SLDS 2.** At Certinia I led a family of AI components covering proposed work, editable tasks, AI-generated text and data-heavy screens. We tested it as an SLDS 2 design partner.
+- **Agentic experience strategy.** I also worked on the strategy for agentic experiences and agent orchestration across several Certinia apps.
 - **"Build Trusted AI-Ready Components with SLDS 2"**, a talk I co-presented at **Dreamforce 2025**. → [Session deck](https://static.rainfocus.com/plus/df25/sess/1748986855926001hFoO/ppdf/BuildTrustedAIReadyComponentswithSLDS2_10_15_1760130097535001Pph8.pdf) · [Salesforce Design recap](https://www.salesforce.com/blog/design-insights-dreamforce-2025/)
 - **SLDS 2 migration automation**, presented at Certinia UK Dev Day.
 - **Accessibility**: CPACC certified. Accessible themes from tokens to code.
